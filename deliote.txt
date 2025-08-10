@@ -1,0 +1,44 @@
+Deloitte Australia Data Analytics Job Simulation on Forage - July 2025
+
+ * Completed a Deloitte job simulation involving data analysis and forensic
+   technology 
+ * Created a data dashboard using Tableau 
+ * Used Excel to classify data and draw business conclusions
+“Why are you interested in this role?”
+
+I recently participated in Deloitte's job simulation on the Forage platform, and
+it was incredibly useful to understand what it might be like to be part of the
+team at Deloitte.
+I was able to analyze data and create a dashboard. I practiced using Tableau and
+Excel and built my data analysis skills in a real-world context.
+Doing this program confirmed that I really enjoy working on technology problems
+for clients and I'm excited to apply these skills on a team at a company like
+Deloitte.
+
+
+=======================================================================================
+
+
+Deloitte Australia Cyber Job Simulation on Forage - July 2025
+
+ * Completed a job simulation involving reading web activity logs
+ * Supported a client in a cyber security breach
+ * Answered questions to identify suspicious user activity
+
+
+“Why are you interested in this role?”
+
+I recently participated in Deloitte's job simulation on the Forage platform, and
+it was incredibly useful to understand what it might be like to participate on a
+cyber security team at Deloitte.
+I was able to help a client determine the source of a data breach and answer
+questions to identify suspicious user activity.
+Doing this program confirmed that I really enjoy working on cyber problems for
+clients and I'm excited to apply these skills on a team at a company like
+Deloitte.
+
+======================================================================================
+
+
+I just completed Accenture Nordics's Software Engineering on Forage.
+Check out the simulation here: https://www.theforage.com/simulations/accenture-nordics/software-engineering-igje

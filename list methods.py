@@ -1,0 +1,14 @@
+a=[1,2,3,1,3,2,5,6,7,2,9,2]
+'''print(a)
+a.append(4)
+print(a)
+a.reverse()
+print(a)
+a.insert(1,100)
+print(a)
+a.pop()
+print(a)
+a.remove(100)
+print(a)'''
+a.pop(1)
+print(a)
